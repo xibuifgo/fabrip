@@ -9,9 +9,9 @@ export function Banner() {
           <p className="text-xl mb-8 text-gray-300 font-light leading-relaxed">
             Connecting creators, businesses, and communities through sustainable repair solutions
           </p>
-          <button className="bg-white text-black px-8 py-4 hover:bg-gray-200 transition-colors font-light tracking-wide">
+          <a href="/get-mending" className="bg-white text-black px-8 py-4 hover:bg-gray-200 transition-colors font-light tracking-wide">
             Get Mending
-          </button>
+          </a>
         </div>
       </div>
     </section>

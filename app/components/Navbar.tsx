@@ -11,7 +11,7 @@ export function Navbar() {
         <div className="flex items-center justify-between">
           {/* Left Menu Items */}
           <div className="flex items-center gap-8">
-            <a href="#mission" className="text-white hover:text-gray-300 transition-colors">
+            <a href="/mission" className="text-white hover:text-gray-300 transition-colors">
               Mission
             </a>
             <a href="#how-it-works" className="text-white hover:text-gray-300 transition-colors">
@@ -22,7 +22,7 @@ export function Navbar() {
           {/* Logo in Center */}
           <div className="absolute left-1/2 transform -translate-x-1/2">
             <div className="text-white text-2xl font-light tracking-wider">
-              LOGO
+              <a href='/'>LOGO</a>
             </div>
           </div>
 
@@ -39,13 +39,13 @@ export function Navbar() {
               {showServicesDropdown && (
                 <div className="absolute top-full mt-2 left-1/2 transform -translate-x-1/2 bg-white shadow-lg rounded-sm min-w-[160px]">
                   <a 
-                    href="#for-businesses" 
+                    href="/for-businesses" 
                     className="block px-6 py-3 text-gray-800 hover:bg-gray-100 transition-colors"
                   >
                     For businesses
                   </a>
                   <a 
-                    href="#for-creators" 
+                    href="/for-creators" 
                     className="block px-6 py-3 text-gray-800 hover:bg-gray-100 transition-colors"
                   >
                     For creators
@@ -53,7 +53,7 @@ export function Navbar() {
                 </div>
               )}
             </div>
-            <a href="#contact" className="text-white hover:text-gray-300 transition-colors">
+            <a href="/contact-us" className="text-white hover:text-gray-300 transition-colors">
               Contact us
             </a>
           </div>
